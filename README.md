@@ -1,0 +1,2 @@
+# minashigoChinese
+minashigo汉化
